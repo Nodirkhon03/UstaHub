@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "UstaHub",
+    "slug": "ustahub",
+    "scheme": "ustahub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-localization", "expo-secure-store"]
+  }
+}
